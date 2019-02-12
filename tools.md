@@ -5,5 +5,12 @@ After each repair maximum HP will decrease.
 After total broke some of the tools can be redone into materials (1/4 of initial cost)
 
 ### Crafting tools
+* Knife
+* Lumbering axe
+* Pixaxe
+* Fishing rod
 
 ### War tools
+* dagger
+* sword
+* bow
