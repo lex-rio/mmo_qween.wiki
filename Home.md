@@ -1,5 +1,13 @@
-This is MMORPG without classes, based on skill leveling.
+This is sandbox MMORPG without classes, based on skill leveling.
+All the [buildings](https://github.com/lex-rio/mmo_qween/wiki/Buildings) in the game are developed and built by players. 
+It is more reliable and cheaper to build buildings in the cities. 
+
+
 
 [Set of available skills](https://github.com/lex-rio/mmo_qween/wiki/Available-skills) are limited with 4 max.
 
 Each character has a list of parameters like S.P.E.C.I.A.L from the fallout. And can't be leveled.
+
+### Main conflict
+
+### Game start
