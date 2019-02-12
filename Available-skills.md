@@ -2,6 +2,8 @@
 * Engineering
 * Lumbering
 * Herbalism
+* Blacksmith
+* Mining
 * Fishing
 
 
