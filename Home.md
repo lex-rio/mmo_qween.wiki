@@ -1,4 +1,4 @@
-This is 2D craft-based sandbox MMORPG without classes, with skill leveling.
+This is 2D craft-based sandbox MMORPG without classes, with skill ([professions](https://github.com/lex-rio/mmo_qween/wiki/professions)) leveling.
 
 Set of available [professions](https://github.com/lex-rio/mmo_qween/wiki/professions) are limited with 4 max.
 
