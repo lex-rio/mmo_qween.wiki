@@ -15,7 +15,7 @@ This allows high-level trading between the cities. And each city can have at lea
 
 Behind the walls of the city there is lots of danger. Wild [animals](https://github.com/lex-rio/mmo_qween/wiki/animals) or non friendly players can attack your [buildings](https://github.com/lex-rio/mmo_qween/wiki/Buildings)
 
-Each [city](https://github.com/lex-rio/mmo_qween/wiki/city) has its own [major](https://github.com/lex-rio/mmo_qween/wiki/major). He can appoint deputy players.
+Each [city](https://github.com/lex-rio/mmo_qween/wiki/city) has its own [major](https://github.com/lex-rio/mmo_qween/wiki/major).
 
 Each character has a list of parameters like S.P.E.C.I.A.L from the fallout. And can't be leveled.
 
