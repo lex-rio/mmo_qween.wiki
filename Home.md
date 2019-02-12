@@ -1,5 +1,8 @@
 This is 2D craft-based sandbox MMORPG without classes, with skill leveling.
 
+Killing the mobs, players can loot only materials (skin, fang, blood, bones etc) and craft this to useful items.
+Also, players can get materials from non-war professions (fishing, mining, lumbering, herbalism)
+
 All the [buildings](https://github.com/lex-rio/mmo_qween/wiki/Buildings) in the game are developed and built by players. 
 It is more reliable and cheaper to build buildings in the cities. 
 
