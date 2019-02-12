@@ -1,7 +1,9 @@
 This is 2D craft-based sandbox MMORPG without classes, with skill leveling.
 
+Set of available [professions](https://github.com/lex-rio/mmo_qween/wiki/professions) are limited with 4 max.
+
 Killing the mobs, players can loot only materials (skin, fang, blood, bones etc) and craft this to useful [tools](https://github.com/lex-rio/mmo_qween/wiki/tools).
-Also, players can get materials from non-war professions (fishing, mining, lumbering, herbalism)
+Also, players can get materials from non-war [professions] (fishing, mining, lumbering, herbalism)
 
 All the [buildings](https://github.com/lex-rio/mmo_qween/wiki/Buildings) in the game are developed and built by players. 
 It is more reliable and cheaper to build buildings in the cities. 
@@ -12,8 +14,6 @@ The best locations for the cities is [resources](https://github.com/lex-rio/mmo_
 This allows high-level trading between the cities. And each city can have at least 1 market. Players can set their goods to the [market](https://github.com/lex-rio/mmo_qween/wiki/market) with own price.
 
 Each [city](https://github.com/lex-rio/mmo_qween/wiki/city) has its own major (the player who is on charge of placing buildings in the city, and probably other stuff). He can appoint deputy players.
-
-[Set of available skills](https://github.com/lex-rio/mmo_qween/wiki/Available-skills) are limited with 4 max.
 
 Each character has a list of parameters like S.P.E.C.I.A.L from the fallout. And can't be leveled.
 
