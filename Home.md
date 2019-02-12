@@ -6,7 +6,7 @@ It is more reliable and cheaper to build buildings in the cities.
 Ideally is not to have NPC. To make players do some routine. Probably with scripting.
 
 The best locations for the cities is [resources](https://github.com/lex-rio/mmo_qween/wiki/resources) sources.
-This allows high-level trading between the cities. And each city can have at least 1 market. Players can set their goods to the market with own price.
+This allows high-level trading between the cities. And each city can have at least 1 market. Players can set their goods to the [market](https://github.com/lex-rio/mmo_qween/wiki/market) with own price.
 
 Each [city](https://github.com/lex-rio/mmo_qween/wiki/city) has its own major (the player who is on charge of placing buildings in the city, and probably other stuff). He can appoint deputy players.
 
