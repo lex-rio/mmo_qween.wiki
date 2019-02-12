@@ -8,5 +8,6 @@
 
 
 ## War skills:
-* Archering
+* Archery
 * Fencing
+* Ballistics
