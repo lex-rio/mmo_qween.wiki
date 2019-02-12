@@ -1,8 +1,9 @@
-This is sandbox MMORPG without classes, based on skill leveling.
+This is craft-based sandbox MMORPG without classes, with skill leveling.
+
 All the [buildings](https://github.com/lex-rio/mmo_qween/wiki/Buildings) in the game are developed and built by players. 
 It is more reliable and cheaper to build buildings in the cities. 
 
-
+Ideally is not to have NPC. To make players do some routine. Probably with scripting.
 
 [Set of available skills](https://github.com/lex-rio/mmo_qween/wiki/Available-skills) are limited with 4 max.
 
