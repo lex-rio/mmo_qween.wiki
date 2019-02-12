@@ -2,7 +2,7 @@ This is 2D craft-based sandbox MMORPG without classes, with skill leveling.
 
 Set of available [professions](https://github.com/lex-rio/mmo_qween/wiki/professions) are limited with 4 max.
 
-Killing the mobs, players can loot only [materials](https://github.com/lex-rio/mmo_qween/wiki/resources) and craft this to useful [tools](https://github.com/lex-rio/mmo_qween/wiki/tools).
+Killing the [mobs](https://github.com/lex-rio/mmo_qween/wiki/mobs), players can loot only [materials](https://github.com/lex-rio/mmo_qween/wiki/resources) and craft this to useful [tools](https://github.com/lex-rio/mmo_qween/wiki/tools).
 Also, players can get materials from non-war [professions](https://github.com/lex-rio/mmo_qween/wiki/professions)
 
 All the [buildings](https://github.com/lex-rio/mmo_qween/wiki/Buildings) in the game are developed and built by players. 
