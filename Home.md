@@ -10,4 +10,6 @@ Each character has a list of parameters like S.P.E.C.I.A.L from the fallout. And
 
 ### Main conflict
 
+There are 3 sides of the conflict and the player can choose before the start.
+
 ### Game start
