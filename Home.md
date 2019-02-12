@@ -5,6 +5,9 @@ It is more reliable and cheaper to build buildings in the cities.
 
 Ideally is not to have NPC. To make players do some routine. Probably with scripting.
 
+
+Each city has its own major (the player who is on charge of placing buildings in the city, and probably other stuff). He can appoint deputy players.
+
 [Set of available skills](https://github.com/lex-rio/mmo_qween/wiki/Available-skills) are limited with 4 max.
 
 Each character has a list of parameters like S.P.E.C.I.A.L from the fallout. And can't be leveled.
