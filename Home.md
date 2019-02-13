@@ -25,6 +25,6 @@ The player starts with a child character. Before start user choosing sex and ski
 
 ### Quests
 
-Quests are self generated from bunch of small stories
+Quests are self generated from bunch of small stories. Quests are based on [[guilds|guild]] relationships.
 
 [[Death]]
