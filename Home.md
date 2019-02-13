@@ -1,5 +1,7 @@
 This is 2D craft-based sandbox MMORPG without classes, with skill ([professions](https://github.com/lex-rio/mmo_qween/wiki/professions)) leveling.
 
+Lot of routine job can be delegated to [slaves](https://github.com/lex-rio/mmo_qween/wiki/slave), which user can get from settlement of wild nomads.
+
 Set of available [professions](https://github.com/lex-rio/mmo_qween/wiki/professions) are limited with 4 max.
 
 Killing the [mobs](https://github.com/lex-rio/mmo_qween/wiki/mobs), players can loot only [materials](https://github.com/lex-rio/mmo_qween/wiki/resources) and craft this to useful [tools](https://github.com/lex-rio/mmo_qween/wiki/tools).
