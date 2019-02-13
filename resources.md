@@ -3,7 +3,7 @@
 * [[Fish]]
 * [[Ore]]
 * [[Grass]]
-* [[Skin]
+* [[Leather]]
 * [[Fang]]
 * [[Blood]]
 * [[Bones]]
