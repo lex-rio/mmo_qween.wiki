@@ -1,0 +1,1 @@
+City is a group of buildings limited with a [[wall]]
