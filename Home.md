@@ -28,3 +28,5 @@ There are 3 sides of the conflict and the player can choose before the start.
 ### Game start
 
 The player starts with a child character. Before start user choosing sex and skin.
+
+[Death](https://github.com/lex-rio/mmo_qween/wiki/death)
