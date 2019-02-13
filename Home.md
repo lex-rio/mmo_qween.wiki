@@ -10,8 +10,6 @@ Also, players can get materials from non-war [professions](https://github.com/le
 All the [buildings](https://github.com/lex-rio/mmo_qween/wiki/Buildings) in the game are developed and built by players. 
 It is more reliable and cheaper to build buildings in the cities. 
 
-Ideally is not to have NPC. To make players do some routine. Probably with scripting.
-
 The best locations for the cities is [resources](https://github.com/lex-rio/mmo_qween/wiki/resources) sources.
 This allows high-level trading between the cities. And each city can have at least 1 market. Players can set their goods to the [market](https://github.com/lex-rio/mmo_qween/wiki/market) with own price.
 
