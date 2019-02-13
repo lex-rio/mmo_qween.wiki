@@ -1,9 +1,9 @@
-* [Stones](https://github.com/lex-rio/mmo_qween/wiki/stones)
-* [Wood branches](https://github.com/lex-rio/mmo_qween/wiki/wood)
-* [Fish](https://github.com/lex-rio/mmo_qween/wiki/fish)
-* [Ore](https://github.com/lex-rio/mmo_qween/wiki/ore)
-* [Grass](https://github.com/lex-rio/mmo_qween/wiki/grass)
-* [Skin](https://github.com/lex-rio/mmo_qween/wiki/skin)
-* [Fang](https://github.com/lex-rio/mmo_qween/wiki/fang)
-* [Blood](https://github.com/lex-rio/mmo_qween/wiki/blood)
-* [Bones](https://github.com/lex-rio/mmo_qween/wiki/bones)
+* [[Stones]]
+* [[Wood branches|wood]]
+* [[Fish]]
+* [[Ore]]
+* [[Grass]]
+* [[Skin]
+* [[Fang]]
+* [[Blood]]
+* [[Bones]]
