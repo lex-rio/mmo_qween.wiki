@@ -1,5 +1,5 @@
 ## Craft skills: 
-* [[Engineering|Engineering]]
+* [[Engineering]]
 * [[Lumbering]]
 * [[Herbalism]]
 * [[Blacksmith]]
