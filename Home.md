@@ -23,7 +23,7 @@ Each character has a list of parameters like S.P.E.C.I.A.L from the fallout. And
 
 The player starts with a child character. Before start user choosing sex and skin.
 
-### Quests
+### [Quest system]
 
 Quests are self generated from bunch of small stories. Quests are based on [[guilds|guild]] relationships.
 
