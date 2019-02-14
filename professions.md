@@ -72,6 +72,7 @@ We may check out profs from Therian saga:
         'Знание морей'
     ]
 ```
+Probably it is better to implement deeper tree
 
 ## Craft skills: 
 * [[Engineering]]
